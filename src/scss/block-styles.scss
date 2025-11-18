@@ -100,7 +100,7 @@ $btn-tertiary-border: transparent;
 }
 
 /* for rendering container size group in block sidebar */
-.boundless-container-size {
+.dream-container-size {
   .components-button-group {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -114,7 +114,7 @@ $btn-tertiary-border: transparent;
     }
   }
 }
-.bl-trustpilot-title {
+.fm-trustpilot-title {
   padding: 5px 15px;
   border: 2px dashed #aaa;
   color: #999;
@@ -144,7 +144,7 @@ $btn-tertiary-border: transparent;
 }
 
 /* Lead Magnet Form */
-.boundless-lead-form-wrapper {
+.dream-lead-form-wrapper {
   padding: 0;
   margin: 0 auto;
   border: 2px solid #3243b2;
@@ -152,13 +152,13 @@ $btn-tertiary-border: transparent;
     margin-left: 10px;
     margin-right: 10px;
   }
-  .boundless-lead-form-content-wrapper {
+  .dream-lead-form-content-wrapper {
     position: relative;
     padding: 40px 30px 48px;
     margin: 0;
   }
 
-  .boundless-lead-form-content {
+  .dream-lead-form-content {
     display: flex;
     flex-wrap: wrap;
   }
@@ -168,14 +168,14 @@ $btn-tertiary-border: transparent;
     width: 100%;
     h3,
     p {
-        font-family: var(--bl-main-font),-apple-system,system-ui,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
+        font-family: var(--fm-main-font),-apple-system,system-ui,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
         font-style: normal;
         line-height: 28px;
         text-align: center;
         color: #262626;
     }
     h3 {
-        font-family: var(--bl-header-font), sans-serif;
+        font-family: var(--fm-header-font), sans-serif;
         font-weight: 700;
         font-size: 24px;
         padding: 0 0 8px;
@@ -230,7 +230,7 @@ $btn-tertiary-border: transparent;
         align-items: center;
         max-width: 150px;
         padding: 16px 24px;
-        font-family: var(--bl-main-font),-apple-system,system-ui,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
+        font-family: var(--fm-main-font),-apple-system,system-ui,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;
         font-style: normal;
         font-weight: 700;
         font-size: 14px;
@@ -251,8 +251,8 @@ $btn-tertiary-border: transparent;
   }
 }
 .components-button.is-pressed {
-    .bl-custom-template-sidebar,    
-    .bl-custom-blog-sidebar {
+    .fm-custom-template-sidebar,    
+    .fm-custom-blog-sidebar {
             rect,
             line,
             circle,

@@ -7,41 +7,41 @@ window.addEventListener('load', function (event) {
 	 * This needs to be updated. It no longer works.
 	 */
 	// Get the User ID.
-	// var blUserSettings = userSettings; // userSettings is defined globally in the admin block editor.
-	// var blUserId = blUserSettings.uid;
+	// var fmUserSettings = userSettings; // userSettings is defined globally in the admin block editor.
+	// var fmUserId = fmUserSettings.uid;
 
 	// // Get local storage.
-	// var blBlockEditorStorage = localStorage.getItem( 'WP_DATA_USER_' + blUserId );
+	// var fmBlockEditorStorage = localStorage.getItem( 'WP_DATA_USER_' + fmUserId );
 	// var blShowWelcomeEditor = false;
-	// var blShowTopToolbar = true;
-	// var blShowFullScreen = false;
-	// if ( null !== blBlockEditorStorage ) {
-	// 	var blBlockEditorStorageJSON = JSON.parse( blBlockEditorStorage );
+	// var fmShowTopToolbar = true;
+	// var fmShowFullScreen = false;
+	// if ( null !== fmBlockEditorStorage ) {
+	// 	var fmBlockEditorStorageJSON = JSON.parse( fmBlockEditorStorage );
 	// 	// Get whether the welcome guide is on or off. Use user's preferences.
-	// 	var blWelcomeGuide = blBlockEditorStorageJSON['core/block-editor'].preferences['core/edit-post']['welcomeGuide'] ?? null;
-	// 	if ( null !== blWelcomeGuide ) {
-	// 		blShowWelcomeEditor = blWelcomeGuide;
+	// 	var fmWelcomeGuide = fmBlockEditorStorageJSON['core/block-editor'].preferences['core/edit-post']['welcomeGuide'] ?? null;
+	// 	if ( null !== fmWelcomeGuide ) {
+	// 		fmShowWelcomeEditor = fmWelcomeGuide;
 	// 	}
 
 	// 	// Get whether the top toolbar is on or off. Use user's preferences.
-	// 	var blTopToolbar = blBlockEditorStorageJSON['core/block-editor'].preferences['core/edit-post']['fixedToolbar'] ?? null;
-	// 	if ( null !== blTopToolbar ) {
-	// 		blShowTopToolbar = blTopToolbar;
+	// 	var fmTopToolbar = fmBlockEditorStorageJSON['core/block-editor'].preferences['core/edit-post']['fixedToolbar'] ?? null;
+	// 	if ( null !== fmTopToolbar ) {
+	// 		fmShowTopToolbar = fmTopToolbar;
 	// 	}
 
 	// 	// Get whether the full screen mode is on or off. Use user's preferences.
-	// 	var blFullScreenMode = blBlockEditorStorageJSON['core/block-editor'].preferences['core/edit-post']['fullscreenMode'] ?? null;
-	// 	if ( null !== blFullScreenMode ) {
-	// 		blShowFullScreen = blFullScreenMode;
+	// 	var fmFullScreenMode = fmBlockEditorStorageJSON['core/block-editor'].preferences['core/edit-post']['fullscreenMode'] ?? null;
+	// 	if ( null !== fmFullScreenMode ) {
+	// 		fmShowFullScreen = fmFullScreenMode;
 	// 	}
 	// }
-	// if ( ! blShowWelcomeEditor ) {
+	// if ( ! fmShowWelcomeEditor ) {
 	// 	wp.data && wp.data.select('core/edit-post').isFeatureActive('welcomeGuide') && wp.data.dispatch('core/edit-post').toggleFeature('welcomeGuide');
 	// }
-	// if ( blShowTopToolbar ) {
+	// if ( fmShowTopToolbar ) {
 	// 	wp.data && ! wp.data.select('core/edit-post').isFeatureActive('fixedToolbar') && wp.data.dispatch('core/edit-post').toggleFeature('fixedToolbar');
 	// }
-	// if ( ! blShowFullScreen ) {
+	// if ( ! fmShowFullScreen ) {
 	// 	wp.data && wp.data.select('core/edit-post').isFeatureActive('fullscreenMode') && wp.data.dispatch('core/edit-post').toggleFeature('fullscreenMode');
 	// }
 	

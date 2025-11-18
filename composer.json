@@ -1,20 +1,12 @@
 {
-    "name": "boundless/bl-author-authority-section",
+    "name": "dream/fm-author-authority-section",
     "description": "All about the author section for the blogs and any block pages",
     "type": "project",
     "license": "GPL3+",
     "authors": [
         {
-            "name": "Ronald Huereca",
-            "email": "ronald.huereca@boundless.com"
-        },
-        {
-            "name": "John Patrick Tabanas",
-            "email": "john.patrick-tabanas@boundless.com"
-        },
-        {
             "name": "Francis Miguel Abella",
-            "email": "francis.miguel-abella@boundless.com"
+            "email": "migyn.s92mike@gmail.com"
         }
     ],
     "config": {
@@ -22,7 +14,7 @@
     },
       "autoload": {
         "psr-4": {
-            "Boundless\\BLCleanPlugin\\": "php/"
+            "DREAM\\FMCleanPlugin\\": "php/"
         }
     }
 }

@@ -1,15 +1,15 @@
 # Block Author Authority Section Repo
 
-Block Author Authority Section Repo is a custom Boundless WordPress plugin that is for the blogs author section and block page's block author section.
+Block Author Authority Section Repo is a custom WordPress plugin that is for the blogs author section and block page's block author section.
 
 ## For Development:
 
 1. Add this repo to your plugin folder
 2. Go to your local global .gitignore file and add this line:
 ```
-wordpress/wp-content/plugins/bl-clean-plugin-repo
+wordpress/wp-content/plugins/fm-clean-plugin-repo
 ```   
-3. Add the folder name to you folder example: `wordpress/wp-content/plugins/bl-plugin-repo`
+3. Add the folder name to you folder example: `wordpress/wp-content/plugins/fm-plugin-repo`
 4. Update the Title, and Description to be displayed to the WordPress Plugin Page
 ```php
 <?php
@@ -22,15 +22,15 @@ Then start Search and replace in your IDE of choice:
 Namespace
 ```
 // namespace or @packages
-Search: BLCleanPlugin
-Replace: BLNewPlugin
+Search: FMCleanPlugin
+Replace: FMNewPlugin
 
 // Defined Variables
-Search: BL_CLEAN_PLUGIN_VERSION
-Replace: BL_NEW_PLUGIN_VERSION
+Search: FM_CLEAN_PLUGIN_VERSION
+Replace: FM_NEW_PLUGIN_VERSION
 
-Search: BL_CLEAN_PLUGIN_FILE
-Replace: BL_NEW_PLUGIN_FILE
+Search: FM_CLEAN_PLUGIN_FILE
+Replace: FM_NEW_PLUGIN_FILE
 
 //
 ```

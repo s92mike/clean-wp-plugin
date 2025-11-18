@@ -3,10 +3,10 @@ module.exports = function (grunt) {
     compress: {
       main: {
         options: {
-          archive: 'bl-author-authority-section.zip'
+          archive: 'fm-clean-plugin.zip'
         },
         files: [
-          { src: ['bl-author-authority-section.php'], dest: '/', filter: 'isFile' }, // includes files in path
+          { src: ['fm-clean-plugin.php'], dest: '/', filter: 'isFile' }, // includes files in path
           { src: ['php/**'], dest: '/' }, // includes files in path and its subdirs,
           { src: ['dist/**'], dest: '/' }, // includes files in path and its subdirs
 		  { src: ['build/**'], dest: '/' }, // includes files in path and its subdirs

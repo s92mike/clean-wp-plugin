@@ -1,5 +1,5 @@
 {
-  "name": "bl-author-authority-section",
+  "name": "fm-author-authority-section",
   "version": "1.0.0",
   "description": "Block utilities and extensions.",
   "main": "index.js",
@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/boundlesshq/bl-author-authority-section.git"
+    "url": "git+https://github.com/s92mike/clean-wp-plugin/fm-clean-plugin.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/boundlesshq/bl-author-authority-section/issues"
+    "url": "https://github.com/s92mike/clean-wp-plugin/issues"
   },
-  "homepage": "https://github.com/boundlesshq/bl-author-authority-section#readme",
+  "homepage": "https://github.com/s92mike/clean-wp-plugin#readme",
   "devDependencies": {
     "@babel/eslint-parser": "^7.19.1",
     "@babel/plugin-proposal-class-properties": "^7.17.12",
